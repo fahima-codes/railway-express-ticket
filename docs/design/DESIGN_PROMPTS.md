@@ -2,15 +2,28 @@
 
 **Version:** Design Prompts v1.0  
 **Status:** Working prompt playbook derived from the approved v2 baseline  
-**Sources:** `AGENTS.md`, `docs/product/PRODUCT_DISCOVERY.md`, `docs/requirements/SRS.md`, `docs/requirements/ACCEPTANCE_CRITERIA.md`, `docs/domain/BUSINESS_RULES.md`, `docs/design/USER_FLOWS.md`, `docs/design/SCREEN_SPECIFICATIONS.md`, `docs/architecture/SYSTEM_ARCHITECTURE.md`, `docs/architecture/ADR/ADR-0002-stack.md`, `docs/api/API_DESIGN.md`, `docs/database/TRANSACTION_STRATEGY.md`  
-**Scope note:** These prompts produce design artifacts only. They do not authorize application code, new dependencies, architecture changes, or destructive operations. Read only the docs relevant to each step; cite them by path or ID instead of copying their details. If a rule is deferred or unresolved, mark it as out of scope and ask for a decision instead of inventing behavior.
+**Sources:** `AGENTS.md`, `docs/product/PRODUCT_DISCOVERY.md`,
+`docs/requirements/SRS.md`, `docs/requirements/ACCEPTANCE_CRITERIA.md`,
+`docs/domain/BUSINESS_RULES.md`, `docs/design/USER_FLOWS.md`,
+`docs/design/SCREEN_SPECIFICATIONS.md`,
+`docs/architecture/SYSTEM_ARCHITECTURE.md`,
+`docs/architecture/ADR/ADR-0002-stack.md`, `docs/api/API_DESIGN.md`,
+`docs/database/TRANSACTION_STRATEGY.md`  
+**Scope note:** These prompts produce design artifacts only. They do not
+authorize application code, new dependencies, architecture changes, or
+destructive operations. Read only the docs relevant to each step; cite them by
+path or ID instead of copying their details. If a rule is deferred or
+unresolved, mark it as out of scope and ask for a decision instead of inventing
+behavior.
 
 ## How to use
 
 1. Run the prompts in order; each step uses the previous step’s output.
 2. Keep outputs concise: short tables, bullets, wireframes, and decision notes.
-3. Do not implement code. If implementation is later requested, require an approved acceptance-criteria mapping and focused tests.
-4. Stop and ask for approval before changing architecture, adding dependencies or framework setup, or performing destructive operations.
+3. Do not implement code. If implementation is later requested, require an
+   approved acceptance-criteria mapping and focused tests.
+4. Stop and ask for approval before changing architecture, adding dependencies
+   or framework setup, or performing destructive operations.
 
 ---
 
@@ -54,7 +67,8 @@ Each direction must include:
 Then critique both directions against generic UI defaults and recommend one. Say what you changed after critique. Do not add dependencies or write code.
 ```
 
-**Expected output:** Two direction options, critique, recommended direction, token proposal.
+**Expected output:** Two direction options, critique, recommended direction,
+token pr0oposal.
 
 ---
 
@@ -282,7 +296,8 @@ Return:
 If any feature has no approved acceptance criterion, do not invent one; ask for approval. Note that TEST_STRATEGY.md is missing and task T-028 owns it.
 ```
 
-**Expected output:** Handoff packet with acceptance-criteria and test requirements.
+**Expected output:** Handoff packet with acceptance-criteria and test
+requirements.
 
 ---
 
