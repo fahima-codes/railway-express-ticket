@@ -1,8 +1,10 @@
 import { MongoClient } from 'mongodb';
 import 'dotenv/config';
-const client = new MongoClient(
+
+export const client = new MongoClient(
   `mongodb://${process.env.DB_USER}:${process.env.DB_PASS}@ac-nbsuiui-shard-00-00.1eul2tk.mongodb.net:27017,ac-nbsuiui-shard-00-01.1eul2tk.mongodb.net:27017,ac-nbsuiui-shard-00-02.1eul2tk.mongodb.net:27017/?ssl=true&replicaSet=atlas-22ujl6-shard-0&authSource=admin`,
 );
+
 export async function connectToMongoDB() {
   try {
     await client.connect();
@@ -10,6 +12,7 @@ export async function connectToMongoDB() {
     return client;
   } catch (err) {
     console.dir(err);
+    throw err;
   }
 }
 
